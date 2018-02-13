@@ -18,7 +18,8 @@ Compiling:
 mkdir build
 cd build
 cmake ..
-make```
+make
+```
 
 In case compilation fails, check that you have all the required dependencies.
 
