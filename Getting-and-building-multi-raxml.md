@@ -14,13 +14,11 @@ Alternatively, you can download and unzip the project from the main page of this
 
 Compiling:
 
-`mkdir build`
-
-`cd build`
-
-`cmake ..`
-
-`make`
+```
+mkdir build
+cd build
+cmake ..
+make```
 
 In case compilation fails, check that you have all the required dependencies.
 
