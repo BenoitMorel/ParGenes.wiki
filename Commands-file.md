@@ -3,7 +3,7 @@ Each line of the commands file consists in:
 * the command ID (unique)
 * the number of ranks that should be allocated to run this command (must be a power of 2)
 * the estimated sequential computational cost of the command (can be set to 1 if unknown) 
-* the command to run. 
+* the command to run (program/script + arguments). 
 
 In this fictional example, we have a program mpi_prime that computes all the prime numbers between two integers and store them in an output file:
 ```
