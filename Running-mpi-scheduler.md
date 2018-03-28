@@ -10,7 +10,7 @@ mpirun -np cores_number build/multi-raxml --split-scheduler library.so commands_
 ```
 
 * library.so: a shared library that contains the implementation of the function `exportable_main` that will be called on each command.
-* commands_file: The [commands file](https://github.com/BenoitMorel/multi-raxml/wiki/Commands-file) contains the commands to run.
+* commands_file: The commands file (see above) contains the commands to run.
 * output_dir: The directory in which multi-raxml will output informations. This directory should already exist. multi-raxml might erase existing files in this directory.
 * cores_number: the number of computational cores. Multi-raxml uses one master rank and will then spawn `cores_number - 1` ranks to execute the input commands.
 
