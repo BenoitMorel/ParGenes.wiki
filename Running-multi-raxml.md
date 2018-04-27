@@ -2,23 +2,57 @@ The multi-raxml script is located [here](https://github.com/BenoitMorel/multi-ra
 
 Usage:
 ```
-Usage: multi-raxml.py [options]
+usage: multi-raxml.py [-h] [-a ALIGNMENTS_DIR] [-o OUTPUT_DIR] [-c CORES]
+                      [--continue] [--msa-filter MSA_FILTER] [-d {nt,aa}]
+                      [--scheduler {split,onecore}]
+                      [--per-msa-raxml-parameters PER_MSA_RAXML_PARAMETERS]
+                      [-s RANDOM_STARTING_TREES] [-p PARSIMONY_STARTING_TREES]
+                      [-r RAXML_GLOBAL_PARAMETERS]
+                      [-R RAXML_GLOBAL_PARAMETERS_STRING] [-b BOOTSTRAPS] [-m]
+                      [--modeltest-global-parameters MODELTEST_GLOBAL_PARAMETERS]
+                      [--per-msa-modeltest-parameters PER_MSA_MODELTEST_PARAMETERS]
+                      [--modeltest-criteria {AICc,AIC,BIC}]
 
-Options:
+optional arguments:
   -h, --help            show this help message and exit
-  -f FASTA_DIR, --fasta-dir=FASTA_DIR
+  -a ALIGNMENTS_DIR, --alignments-dir ALIGNMENTS_DIR
                         Directory containing the fasta files
-  -o OUTPUT_DIR, --output-dir=OUTPUT_DIR
+  -o OUTPUT_DIR, --output-dir OUTPUT_DIR
                         Output directory
-  -r OPTIONS_FILE, --raxml-arguments-file=OPTIONS_FILE
-                        A file containing the additional arguments to pass to
-                        raxml
-  -b BOOTSTRAPS, --bs-trees=BOOTSTRAPS
-                        The number of bootstraps trees to compute
-  -c CORES, --cores=CORES
+  -c CORES, --cores CORES
                         The number of computational cores available for
                         computation
+  --continue            Allow multi-raxml to continue the analysis from the
+                        last checkpoint
+  --msa-filter MSA_FILTER
+                        A file containing the names of the msa files to
+                        process
+  -d {nt,aa}, --datatype {nt,aa}
+                        Alignments datatype
+  --scheduler {split,onecore}
+                        Sceduling strategy. onecore might be interesting for
+                        debugging crashing jobs
+  --per-msa-raxml-parameters PER_MSA_RAXML_PARAMETERS
+                        A file containing per-msa raxml parameters
+  -s RANDOM_STARTING_TREES, --random-starting-trees RANDOM_STARTING_TREES
+                        The number of starting trees
+  -p PARSIMONY_STARTING_TREES, --parsimony-starting-trees PARSIMONY_STARTING_TREES
+                        The number of starting parsimony trees
+  -r RAXML_GLOBAL_PARAMETERS, --raxml-global-parameters RAXML_GLOBAL_PARAMETERS
+                        A file containing the parameters to pass to raxml
+  -R RAXML_GLOBAL_PARAMETERS_STRING, --raxml-global-parameters-string RAXML_GLOBAL_PARAMETERS_STRING
+                        List of parameters to pass to raxml (see also --raxml-
+                        global-parameters)
+  -b BOOTSTRAPS, --bs-trees BOOTSTRAPS
+                        The number of bootstrap trees to compute
   -m, --use-modeltest   Autodetect the model with modeltest
+  --modeltest-global-parameters MODELTEST_GLOBAL_PARAMETERS
+                        A file containing the parameters to pass to modeltest
+  --per-msa-modeltest-parameters PER_MSA_MODELTEST_PARAMETERS
+                        A file containing per-msa modeltest parameters
+  --modeltest-criteria {AICc,AIC,BIC}
+                        Alignments datatype
+
 
 ```
 
