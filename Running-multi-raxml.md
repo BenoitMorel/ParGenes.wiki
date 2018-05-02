@@ -1,4 +1,4 @@
-The multi-raxml script is located [here](https://github.com/BenoitMorel/multi-raxml/blob/master/multi-raxml/multi-raxml.py). Please make sure that you have run the installation script (see the README).
+The multi-raxml script is located [here](https://github.com/BenoitMorel/multi-raxml/blob/master/multi-raxml/multi-raxml.py). Please make sure that you [compiled](https://github.com/BenoitMorel/ParGenes/wiki/Building-the-project) the source beforehand.
 
 You need to specify a directory containing MSAs files, and some additional parameters. The script will simultaneously and independently treat each MSA file.
 
