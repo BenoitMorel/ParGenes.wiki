@@ -7,5 +7,5 @@ Main features:
 * Model selection with ModelTest-NG
 * ML and Bootstrap Searches with RAxML-NG
 
-See [here how to run multi-raxml](https://github.com/BenoitMorel/ParGenes/wiki/Running-multi-raxml)
+To get started, please see how to [compile](https://github.com/BenoitMorel/ParGenes/wiki/Building-the-project) and [run](https://github.com/BenoitMorel/ParGenes/wiki/Running-multi-raxml) the project.
 
