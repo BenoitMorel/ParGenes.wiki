@@ -1,6 +1,6 @@
 The multi-raxml script is located [here](https://github.com/BenoitMorel/multi-raxml/blob/master/multi-raxml/multi-raxml.py). Please make sure that you [compiled](https://github.com/BenoitMorel/ParGenes/wiki/Building-the-project) the source beforehand.
 
-You need to specify a directory containing MSAs files, and some additional parameters. The script will simultaneously and independently treat each MSA file.
+Multi-raxml needs an input directory containing MSAs files, and some additional parameters. The script will simultaneously and independently treat each MSA file.
 
 Main features:
 * Finding the best-fit model with model-test-ng
@@ -64,8 +64,10 @@ optional arguments:
 ```
 
 
-For instance, you can run from the root of the repository:
+For instance, from the root of the repository:
 ```
 python multi-raxml/multi-raxml.py -f examples/fasta_files/ -r examples/results examples/raxml_options.txt -c 4
 ```
 to run raxml on the two fasta files located in `examples/fasta_file` with 4 cores and using a GTR model. The results will be generated in `examples/results`. 
+
+Much more examples of multi-raxml usage can be found [here](https://github.com/BenoitMorel/ParGenes/tree/master/examples).
