@@ -1,4 +1,11 @@
-The multi-raxml script is located [here](https://github.com/BenoitMorel/multi-raxml/blob/master/multi-raxml/multi-raxml.py). Please make sure that you have run the installation script.
+The multi-raxml script is located [here](https://github.com/BenoitMorel/multi-raxml/blob/master/multi-raxml/multi-raxml.py). Please make sure that you have run the installation script (see the README).
+
+You need to specify a directory containing MSAs files, and some additional parameters. The script will simultaneously and independently treat each MSA file.
+
+Main features:
+* Finding the best-fit model with model-test-ng
+* ML tree search with raxml-ng, from one or more starting trees, and keep the best one
+* Bootstraps trees and branch support values computation
 
 Usage:
 ```
