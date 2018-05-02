@@ -1,7 +1,9 @@
 Welcome to the multi-raxml wiki!
 
-The repository contains two components:
-* **mpi-scheduler:** A C++ program that schedules independent MPI runs from a command file.
-* **multi-raxml:** A python script that uses mpi-scheduler and raxml-ng to generate ML trees from different MSA files.
+Multi-raxml is a massively parallel tool for model selection and tree inference on thousands of genes
 
-As a user, you are very likely to be interested in multi-raxml only. In this case, you do not need to read the mpi-scheduler wiki.
+Main features:
+* Simultaneous multiple MSAs processing
+* Model selection with ModelTest-NG
+* ML and Bootstrap Searches with RAxML-NG
+
