@@ -9,19 +9,24 @@ Main features:
 
 Usage:
 ```
-usage: multi-raxml.py [-h] [-a ALIGNMENTS_DIR] [-o OUTPUT_DIR] [-c CORES]
-                      [--continue] [--msa-filter MSA_FILTER] [-d {nt,aa}]
-                      [--scheduler {split,onecore}]
+usage: multi-raxml.py [-h] [--dry-run] [-a ALIGNMENTS_DIR] [-o OUTPUT_DIR]
+                      [-c CORES] [--continue] [--msa-filter MSA_FILTER]
+                      [-d {nt,aa}] [--scheduler {split,onecore}]
                       [--per-msa-raxml-parameters PER_MSA_RAXML_PARAMETERS]
                       [-s RANDOM_STARTING_TREES] [-p PARSIMONY_STARTING_TREES]
                       [-r RAXML_GLOBAL_PARAMETERS]
-                      [-R RAXML_GLOBAL_PARAMETERS_STRING] [-b BOOTSTRAPS] [-m]
+                      [-R RAXML_GLOBAL_PARAMETERS_STRING] [-b BOOTSTRAPS]
+                      [--percentage-jobs-double-cores PERCENTAGE_JOBS_DOUBLE_CORES]
+                      [-m]
                       [--modeltest-global-parameters MODELTEST_GLOBAL_PARAMETERS]
                       [--per-msa-modeltest-parameters PER_MSA_MODELTEST_PARAMETERS]
                       [--modeltest-criteria {AICc,AIC,BIC}]
+                      [--modeltest-perjob-cores MODELTEST_CORES]
+
 
 optional arguments:
   -h, --help            show this help message and exit
+  --dry-run
   -a ALIGNMENTS_DIR, --alignments-dir ALIGNMENTS_DIR
                         Directory containing the fasta files
   -o OUTPUT_DIR, --output-dir OUTPUT_DIR
@@ -36,9 +41,10 @@ optional arguments:
                         process
   -d {nt,aa}, --datatype {nt,aa}
                         Alignments datatype
-  --scheduler {split,onecore}
-                        Sceduling strategy. onecore might be interesting for
-                        debugging crashing jobs
+  --core-assignment {high,medium,low}
+                        Policy to decide the per-job number of cores (low
+                        favors a low per-job number of cores)
+  --valgrind            Run the scheduler with valgrind
   --per-msa-raxml-parameters PER_MSA_RAXML_PARAMETERS
                         A file containing per-msa raxml parameters
   -s RANDOM_STARTING_TREES, --random-starting-trees RANDOM_STARTING_TREES
@@ -52,6 +58,9 @@ optional arguments:
                         global-parameters)
   -b BOOTSTRAPS, --bs-trees BOOTSTRAPS
                         The number of bootstrap trees to compute
+  --percentage-jobs-double-cores PERCENTAGE_JOBS_DOUBLE_CORES
+                        Percentage (between 0 and 1) of jobs that will receive
+                        twice more cores
   -m, --use-modeltest   Autodetect the model with modeltest
   --modeltest-global-parameters MODELTEST_GLOBAL_PARAMETERS
                         A file containing the parameters to pass to modeltest
@@ -59,7 +68,9 @@ optional arguments:
                         A file containing per-msa modeltest parameters
   --modeltest-criteria {AICc,AIC,BIC}
                         Alignments datatype
-
+  --modeltest-perjob-cores MODELTEST_CORES
+                        Number of cores to assign to each modeltest core (at
+                        least 4)
 
 ```
 
