@@ -6,5 +6,5 @@ If you get any issue, please proceed the following instructions:
 
 If this page did not help you solving your issue, please [report it](https://github.com/BenoitMorel/ParGenes/issues).
 
-(This page is not finished yet)
+
 
