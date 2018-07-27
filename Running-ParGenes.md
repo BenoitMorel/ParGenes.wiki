@@ -1,6 +1,6 @@
-The multi-raxml script is located [here](https://github.com/BenoitMorel/multi-raxml/blob/master/multi-raxml/multi-raxml.py). Please make sure that you [compiled](https://github.com/BenoitMorel/ParGenes/wiki/Building-the-project) the source beforehand.
+The ParGenes script is located [here](https://github.com/BenoitMorel/multi-raxml/blob/master/pargenes/pargenes.py). Please make sure that you [compiled](https://github.com/BenoitMorel/ParGenes/wiki/Building-the-project) the source beforehand.
 
-Multi-raxml needs an input directory containing MSAs files, and some additional parameters. The script will simultaneously and independently treat each MSA file.
+ParGenes needs an input directory containing MSAs files, and some additional parameters. The script will simultaneously and independently treat each MSA file.
 
 Main features:
 * Finding the best-fit model with model-test-ng
@@ -9,7 +9,7 @@ Main features:
 
 Usage:
 ```
-usage: multi-raxml.py [-h] [--dry-run] [-a ALIGNMENTS_DIR] [-o OUTPUT_DIR]
+usage: pargenes.py [-h] [--dry-run] [-a ALIGNMENTS_DIR] [-o OUTPUT_DIR]
                       [-c CORES] [--continue] [--msa-filter MSA_FILTER]
                       [-d {nt,aa}] [--scheduler {split,onecore}]
                       [--per-msa-raxml-parameters PER_MSA_RAXML_PARAMETERS]
