@@ -1,6 +1,6 @@
-Welcome to the multi-raxml wiki!
+Welcome to the ParGenes wiki!
 
-Multi-raxml is a massively parallel tool for model selection and tree inference on thousands of genes
+ParGenes is a massively parallel tool for model selection and tree inference on thousands of genes
 
 Main features:
 * Simultaneous multiple MSAs processing
