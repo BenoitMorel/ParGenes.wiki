@@ -2,16 +2,19 @@ The ParGenes script is located [here](https://github.com/BenoitMorel/multi-raxml
 
 ParGenes needs an input directory containing MSAs files, and some additional parameters. The script will treat each MSA file simultaneously and independently.
 
-# Main features:
+## Main features:
+For each MSA in a directory:
 * Finding the best-fit model with model-test-ng
 * ML tree search with raxml-ng, from one or more starting trees, and keep the best one
 * Bootstraps trees and branch support values computation
 
-# Minimum command line
+## Minimum command line
 
 Specify at least the directory containing the MSAs (`-a`), the output directory (`-o`), the number of cores (`-c`) and the type of the sequences (`-d` `aa` or `nt`).
 
-# Choosing the number of cores and the parallelization scheme
+example: `python3 pargenes/pargenes.py -a msa_dir -o output_dir -c 32 -d aa`
+
+## Choosing the number of cores and the parallelization scheme
 
 ParGenes provides an MPI (`--scheduler split`) and an OpenMP (`--scheduler openmp`) implementations.
  * Use MPI when running on a multiple nodes architecture (clusters).
@@ -23,12 +26,8 @@ When running ParGenes on a cluster, you might want to know the maximum number of
 In general, do not exceed the number of physical cores your hardware has (ParGenes is not aware of this number).
 
 
+## Usage
 
-
-
- 
-
-Usage:
 ```
 usage: pargenes.py 
   -h, --help            show this help message and exit
