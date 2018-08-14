@@ -81,10 +81,7 @@ usage: pargenes.py
 ```
 
 
-For instance, from the root of the repository:
-```
-python pargenes/pargenes.py -f examples/fasta_files/ -r examples/results examples/raxml_options.txt -c 4
-```
-to run raxml on the two fasta files located in `examples/fasta_file` with 4 cores and using a GTR model. The results will be generated in `examples/results`. 
 
-More examples of ParGenes usage can be found [here](https://github.com/BenoitMorel/ParGenes/tree/master/examples).
+## Examples
+
+See our examples of ParGenes usages: [here](https://github.com/BenoitMorel/ParGenes/tree/master/examples).
