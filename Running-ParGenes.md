@@ -2,10 +2,14 @@ The ParGenes script is located [here](https://github.com/BenoitMorel/multi-raxml
 
 ParGenes needs an input directory containing MSAs files, and some additional parameters. The script will treat each MSA file simultaneously and independently.
 
-Main features:
+# Main features:
 * Finding the best-fit model with model-test-ng
 * ML tree search with raxml-ng, from one or more starting trees, and keep the best one
 * Bootstraps trees and branch support values computation
+
+# Minimum command line
+
+Specify at least the directory containing the MSAs (`-a`), the output directory (-o), the number of cores (-c) and the type of the sequences (-d aa or nt).
 
 Usage:
 ```
