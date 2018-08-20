@@ -19,7 +19,7 @@ With BS support values (if enabled): `supports_run/results/<MSA_NAME>.support.ra
 
 Each run directory corresponds to a step in the pipeline (parsing, modeltest, maximum likelihood tree search, support values). Each step runs several jobs in parallel. Note that the BS replicates are computed in the ML tree search step, and the support values step only computes the support values from these replicates.
 
-These directory contain the following files:
+These directories contain the following files:
 * logs.txt: log file.
 * results: output of the runs (trees, models, etc.).
 * per_job_logs: per-job logs.
