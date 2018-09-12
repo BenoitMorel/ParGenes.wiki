@@ -12,7 +12,7 @@ For each MSA in a directory:
 
 Specify at least the directory containing the MSAs (`-a`), the output directory (`-o`), the number of cores (`-c`) and the type of the sequences (`-d` `aa` or `nt`).
 
-example: `python3 pargenes/pargenes.py -a msa_dir -o output_dir -c 32 -d aa`
+example: `python pargenes/pargenes.py -a msa_dir -o output_dir -c 32 -d aa`
 
 ## Choosing the number of cores and the parallelization scheme
 
