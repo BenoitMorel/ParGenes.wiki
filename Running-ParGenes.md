@@ -1,4 +1,4 @@
-The ParGenes script is located [here](https://github.com/BenoitMorel/multi-raxml/blob/master/pargenes/pargenes.py). Please make sure that you the source beforehand (with the install script at the root directory).
+The ParGenes script is located [here](https://github.com/BenoitMorel/multi-raxml/blob/master/pargenes/pargenes.py). Please make sure that you compiled the source beforehand (with the install script at the root directory).
 
 ParGenes needs an input directory containing MSAs files, and some additional parameters. The script will treat each MSA file simultaneously and independently.
 
