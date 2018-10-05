@@ -46,7 +46,7 @@ ParGenes provides an MPI (`--scheduler split`) and an OpenMP (`--scheduler openm
  * Use OpenMP when running on your personal laptop or on a single node.
 If you are not sure about which one to use, stay with MPI (the default one).
 
-When running ParGenes on a cluster, you might want to know the maximum number of cores you can request without wasting computational resources. To determine this optimal number of cores, you can first perform a dry run: set the number of cores to 2 (`-c 2`), and add `--dry-run` to your command line. In the dry run mode, ParGenes only reads the MSA files and tries to guess the optimal number of cores to use. This number is printed in the logs (for instance `Recommended number of cores: 14`). If
+When running ParGenes on a cluster, you might want to know the maximum number of cores you can request without wasting computational resources. To determine this optimal number of cores, you can first perform a dry run: set the number of cores to at least 2 (`-c 2` or more), and add `--dry-run` to your command line. In the dry run mode, ParGenes only reads the MSA files and tries to guess the optimal number of cores to use. This number is printed in the logs (for instance `Recommended number of cores: 14`). If
 
 In general, do not exceed the number of physical cores your hardware has (ParGenes is not aware of this number).
 
