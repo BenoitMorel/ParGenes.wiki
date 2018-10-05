@@ -51,7 +51,7 @@ When running ParGenes on a cluster, you might want to know the maximum number of
 In general, do not exceed the number of physical cores your hardware has (ParGenes is not aware of this number).
 
 
-## Usage
+## ParGenes arguments
 
 ```
 usage: pargenes.py 
