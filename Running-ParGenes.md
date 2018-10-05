@@ -17,6 +17,19 @@ In addition, you need to specify a model: either with modeltesting (`-m`), to au
 example: `python pargenes/pargenes.py -a msa_dir -o output_dir -c 32 -d nt -R "--model GTR"`
 
 
+## Global raxml (or modeltest) options
+To specify some parameters to all raxml runs (for instance if you want to set the same model for all the MSAs), you can use `--raxml-global-parameters <file>`. The file should contain one unique line with all the raxml arguments you want to add. 
+
+Example of the content of this file:
+```--model GTR --brlen unscaled``` 
+
+The same applies to modeltest (`--modeltest-global-parameters`)
+
+## Per-msa raxml (or modeltest) options
+
+When using options 
+
+
 ## Choosing the number of cores and the parallelization scheme
 
 ParGenes provides an MPI (`--scheduler split`) and an OpenMP (`--scheduler openmp`) implementations.
@@ -82,7 +95,6 @@ usage: pargenes.py
                         least 4)
 
 ```
-
 
 
 ## Examples
