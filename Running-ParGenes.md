@@ -23,21 +23,30 @@ To specify some parameters to all raxml runs (for instance if you want to set th
 Example of the content of this file:
 ```--model GTR --brlen unscaled``` 
 
-The same applies to modeltest (`--modeltest-global-parameters`)
+The same applies to modeltest options (`--modeltest-global-parameters`)
 
 ## Per-msa raxml (or modeltest) options
 
-When using options 
+To apply different options to each MSA, please use the option`--per-msa-raxml-parameters <file>`. 
+The file should contain one line per MSA for which you want to add options. Each line starts with the MSA file name (without its path!) followed with the arguments. 
 
+For instance:
+```
+msa1.fasta --model partition1.part 
+msa2.fasta --model partition2.part 
+msa3.fasta --model partition3.part 
+```
+
+The same applies to modeltest options (`--per-msa-modeltest-parameters`) 
 
 ## Choosing the number of cores and the parallelization scheme
 
 ParGenes provides an MPI (`--scheduler split`) and an OpenMP (`--scheduler openmp`) implementations.
- * Use MPI when running on a multiple nodes architecture (clusters).
- * Use OpenMP when running on your personal laptop.
+ * Use MPI when running on a multiple nodes architecture (e.g. clusters).
+ * Use OpenMP when running on your personal laptop or on a single node.
 If you are not sure about which one to use, stay with MPI (the default one).
 
-When running ParGenes on a cluster, you might want to know the maximum number of cores you can request without wasting computational resources. To determine this optimal number of cores, you can first perform a dry run: set the number of cores to 2 (`-c 2`), and add `--dry-run` to your command line. In the dry run mode, ParGenes only reads the MSA files and tries to guess the optimal number of cores to use. This number is printed in the logs (for instance `Recommended number of cores: 14`).
+When running ParGenes on a cluster, you might want to know the maximum number of cores you can request without wasting computational resources. To determine this optimal number of cores, you can first perform a dry run: set the number of cores to 2 (`-c 2`), and add `--dry-run` to your command line. In the dry run mode, ParGenes only reads the MSA files and tries to guess the optimal number of cores to use. This number is printed in the logs (for instance `Recommended number of cores: 14`). If
 
 In general, do not exceed the number of physical cores your hardware has (ParGenes is not aware of this number).
 
