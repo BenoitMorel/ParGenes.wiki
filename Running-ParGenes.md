@@ -54,6 +54,12 @@ In general, do not exceed the number of physical cores your hardware has (ParGen
 ## ParGenes arguments
 
 ```
+
+
+|    Command     |  Meaning  |
+|----------------|-----------|
+| `-a`, `--alignments-dir`     | directory containing MSA files (fasta or phylip). ParGenes will try to parse all the files in this directory. |
+
 usage: pargenes.py 
   -h, --help            show this help message and exit
   --dry-run
