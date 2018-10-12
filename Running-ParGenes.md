@@ -53,30 +53,26 @@ In general, do not exceed the number of physical cores your hardware has (ParGen
 
 ## ParGenes arguments
 
-```
-
+Unless stated otherwise, we strongly recommend you to use absolute paths when giving a file or directory location.
 
 |    Command     |  Meaning  |
 |----------------|-----------|
-| `-a`, `--alignments-dir`     | directory containing MSA files (fasta or phylip). ParGenes will try to parse all the files in this directory. |
+| `-a`, `--alignments-dir`     | Directory containing the input MSA files (fasta or phylip). ParGenes will try to parse all the files in this directory. |
+| `-o`, `--output-dir`     | Output directory. If the directory does not exist, it ParGenes creates it. Else, ParGenes will abort unless you are running from a checkpoint (see `--continue` option) |
+| `-c`, `--cores`     | Number of cores allocated for this job. Do not exceed the number of physical cores available. |
+| `-d`, `--data-type`     | Alignments type: nucleotides or amino acids. Possible values: `{nt,aa}`. |
+| `--dry-run`     | Special mode to parse the MSA, and compute some statistics without running the analysis. In particular, outputs an estimation of the maximum number of cores that a user could assign to this job without losing parallel efficiency. See also [this section](https://github.com/BenoitMorel/ParGenes/wiki/Running-ParGenes#choosing-the-number-of-cores-and-the-parallelization-scheme) |
+| `--continue`     | Restart the analysis from the last checkpoint. Apart from this argument and the number of cores (̀`--cores`), please avoid changing any of the program inputs. For instance, use this option when your previous run stopped because of a hardware breakdown or a reached wall-time limit.  |
+| `--scheduler`     | Defines the scheduling strategy. Possible values are: {split,onecore,openmp}. Please read [this section](https://github.com/BenoitMorel/ParGenes/wiki/Running-ParGenes#choosing-the-number-of-cores-and-the-parallelization-scheme) |
+| `-a`, `--`     | plop |
 
+
+```
 usage: pargenes.py 
-  -h, --help            show this help message and exit
-  --dry-run
-  -a ALIGNMENTS_DIR, --alignments-dir ALIGNMENTS_DIR
-                        Directory containing the fasta files
-  -o OUTPUT_DIR, --output-dir OUTPUT_DIR
-                        Output directory
-  -c CORES, --cores CORES
-                        The number of computational cores available for
-                        computation
-  --continue            Allow pargenes to continue the analysis from the last
-                        checkpoint
+  
   --msa-filter MSA_FILTER
                         A file containing the names of the msa files to
                         process
-  -d {nt,aa}, --datatype {nt,aa}
-                        Alignments datatype
   --scheduler {split,onecore,openmp}
                         Sceduling strategy. Prefer split for multiple nodes platforms, and openmp else (for instance when running on your personal computer.
   --core-assignment {high,medium,low}
