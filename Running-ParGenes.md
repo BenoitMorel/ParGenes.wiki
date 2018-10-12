@@ -55,7 +55,7 @@ In general, do not exceed the number of physical cores your hardware has (ParGen
 
 Unless stated otherwise, we strongly recommend you to use absolute paths when giving a file or directory location.
 
-|    Command     |  Meaning  |
+|    Command                |  Meaning  |
 |---------------------------|-----------|
 | `-a`, `--alignments-dir`     | Directory containing the input MSA files (fasta or phylip). ParGenes will try to parse all the files in this directory. |
 | `-o`, `--output-dir`     | Output directory. If the directory does not exist, it ParGenes creates it. Else, ParGenes will abort unless you are running from a checkpoint (see `--continue` option) |
