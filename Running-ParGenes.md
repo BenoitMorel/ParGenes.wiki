@@ -55,6 +55,8 @@ In general, do not exceed the number of physical cores your hardware has (ParGen
 
 Unless stated otherwise, we strongly recommend you to use absolute paths when giving a file or directory location.
 
+### Common arguments
+
 |    Command                |  Meaning  |
 |---------------------------|-----------|
 | `-a`, `--alignments-dir`     | Directory containing the input MSA files (fasta or phylip). ParGenes will try to parse all the files in this directory. |
@@ -64,7 +66,10 @@ Unless stated otherwise, we strongly recommend you to use absolute paths when gi
 | `--dry-run`     | Special mode to parse the MSA, and compute some statistics without running the analysis. In particular, outputs an estimation of the maximum number of cores that a user could assign to this job without losing parallel efficiency. See also [this section](https://github.com/BenoitMorel/ParGenes/wiki/Running-ParGenes#choosing-the-number-of-cores-and-the-parallelization-scheme) |
 | `--continue`     | Restart the analysis from the last checkpoint. Apart from this argument and the number of cores (̀`--cores`), please avoid changing any of the program inputs. For instance, use this option when your previous run stopped because of a hardware breakdown or a reached wall-time limit.  |
 | `--scheduler`     | Defines the scheduling strategy. Possible values are: {split,onecore,openmp}. Please read [this section](https://github.com/BenoitMorel/ParGenes/wiki/Running-ParGenes#choosing-the-number-of-cores-and-the-parallelization-scheme) |
-| `-a`, `--`     | plop |
+| `-r`, `--raxml-global-parameters`     | Path to a file containing one single line with the arguments to pass to all the raxml runs. For instance, the file can contain: `--model GTR --brlen unscaled`  |
+| `-R`, `--raxml-global-parameters-string`     | Alternative to `--raxml-global-parameters`: a quoted string with the arguments to pass to all the raxml runs. For instance: `-R "--model GTR --brlen unscaled"`.   |
+| `-a`, `--`     | todo |
+| `-a`, `--`     | todo |
 
 
 ```
@@ -73,8 +78,6 @@ usage: pargenes.py
   --msa-filter MSA_FILTER
                         A file containing the names of the msa files to
                         process
-  --scheduler {split,onecore,openmp}
-                        Sceduling strategy. Prefer split for multiple nodes platforms, and openmp else (for instance when running on your personal computer.
   --core-assignment {high,medium,low}
                         Policy to decide the per-job number of cores (low
                         favors a low per-job number of cores)
