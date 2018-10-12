@@ -62,15 +62,16 @@ Unless stated otherwise, we strongly recommend you to use absolute paths when gi
 | `-a`, `--alignments-dir`     | Directory containing the input MSA files (fasta or phylip). ParGenes will try to parse all the files in this directory. |
 | `-o`, `--output-dir`     | Output directory. If the directory does not exist, it ParGenes creates it. Else, ParGenes will abort unless you are running from a checkpoint (see `--continue` option) |
 | `-c`, `--cores`     | Number of cores allocated for this job. Do not exceed the number of physical cores available. |
-| `-d`, `--data-type`     | Alignments type: nucleotides or amino acids. Possible values: `{nt,aa}`. |
+| `-d`, `--data-type`     | Alignments type: nucleotides or amino acids. Possible values: {`nt`,`aa`}. |
 | `--dry-run`     | Special mode to parse the MSA, and compute some statistics without running the analysis. In particular, outputs an estimation of the maximum number of cores that a user could assign to this job without losing parallel efficiency. See also [this section](https://github.com/BenoitMorel/ParGenes/wiki/Running-ParGenes#choosing-the-number-of-cores-and-the-parallelization-scheme) |
 | `--continue`     | Restart the analysis from the last checkpoint. Apart from this argument and the number of cores (̀`--cores`), please avoid changing any of the program inputs. For instance, use this option when your previous run stopped because of a hardware breakdown or a reached wall-time limit.  |
-| `--scheduler`     | Defines the scheduling strategy. Possible values are: {split,onecore,openmp}. Please read [this section](https://github.com/BenoitMorel/ParGenes/wiki/Running-ParGenes#choosing-the-number-of-cores-and-the-parallelization-scheme) |
+| `--scheduler`     | Defines the scheduling strategy. Possible values are: {`split`,`onecore`,`openmp`}. Please read [this section](https://github.com/BenoitMorel/ParGenes/wiki/Running-ParGenes#choosing-the-number-of-cores-and-the-parallelization-scheme) |
 | `-r`, `--raxml-global-parameters`     | Path to a file containing one single line with the arguments to pass to all the raxml runs. For instance, the file can contain: `--model GTR --brlen unscaled`  |
-| `-R`, `--raxml-global-parameters-string`     | Alternative to `--raxml-global-parameters`: a quoted string with the arguments to pass to all the raxml runs. For instance: `-R "--model GTR --brlen unscaled"`.   |
+| `-R`, `--raxml-global-parameters-string`   | Alternative to `--raxml-global-parameters`: a quoted string with the arguments to pass to all the raxml runs. For instance: `-R "--model GTR --brlen unscaled"`.   |
 | `-a`, `--`     | todo |
 | `-a`, `--`     | todo |
 
+Other arguments (todo: move the to the upper array)
 
 ```
 usage: pargenes.py 
@@ -87,11 +88,6 @@ usage: pargenes.py
                         The number of starting trees
   -p PARSIMONY_STARTING_TREES, --parsimony-starting-trees PARSIMONY_STARTING_TREES
                         The number of starting parsimony trees
-  -r RAXML_GLOBAL_PARAMETERS, --raxml-global-parameters RAXML_GLOBAL_PARAMETERS
-                        A file containing the parameters to pass to raxml
-  -R RAXML_GLOBAL_PARAMETERS_STRING, --raxml-global-parameters-string RAXML_GLOBAL_PARAMETERS_STRING
-                        List of parameters to pass to raxml (see also --raxml-
-                        global-parameters)
   -b BOOTSTRAPS, --bs-trees BOOTSTRAPS
                         The number of bootstrap trees to compute
   --percentage-jobs-double-cores PERCENTAGE_JOBS_DOUBLE_CORES
