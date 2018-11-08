@@ -46,6 +46,8 @@ ParGenes provides an MPI (`--scheduler split`) and an OpenMP (`--scheduler openm
  * Use OpenMP when running on your personal laptop or on a single node.
 If you are not sure about which one to use, stay with MPI (the default one).
 
+The number of cores should be at least 2!
+
 When running ParGenes on a cluster, you might want to know the maximum number of cores you can request without wasting computational resources. To determine this optimal number of cores, you can first perform a dry run: set the number of cores to at least 2 (`-c 2` or more), and add `--dry-run` to your command line. In the dry run mode, ParGenes only reads the MSA files and tries to guess the optimal number of cores to use. This number is printed in the logs (for instance `Recommended number of cores: 14`). If
 
 In general, do not exceed the number of physical cores your hardware has (ParGenes is not aware of this number).
@@ -61,7 +63,7 @@ Unless stated otherwise, we strongly recommend you to use absolute paths when gi
 |---------------------------|-----------|
 | `-a`, `--alignments-dir`     | Directory containing the input MSA files (fasta or phylip). ParGenes will try to parse all the files in this directory. |
 | `-o`, `--output-dir`     | Output directory. If the directory does not exist, it ParGenes creates it. Else, ParGenes will abort unless you are running from a checkpoint (see `--continue` option) |
-| `-c`, `--cores`     | Number of cores allocated for this job. Do not exceed the number of physical cores available. |
+| `-c`, `--cores`     | Number of cores allocated for this job. Do not exceed the number of physical cores available. Should be at least 2. |
 | `-d`, `--data-type`     | Alignments type: nucleotides or amino acids. Possible values: {`nt`,`aa`}. |
 | `--dry-run`     | Special mode to parse the MSA, and compute some statistics without running the analysis. In particular, outputs an estimation of the maximum number of cores that a user could assign to this job without losing parallel efficiency. See also [this section](https://github.com/BenoitMorel/ParGenes/wiki/Running-ParGenes#choosing-the-number-of-cores-and-the-parallelization-scheme) |
 | `--continue`     | Restart the analysis from the last checkpoint. Apart from this argument and the number of cores (̀`--cores`), please avoid changing any of the program inputs. For instance, use this option when your previous run stopped because of a hardware breakdown or a reached wall-time limit.  |
