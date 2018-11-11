@@ -48,6 +48,8 @@ Unless stated otherwise, we strongly recommend you to use absolute paths when gi
 
 ### Raxml-related arguments
 
+|    Command                |  Meaning  |
+|---------------------------|-----------|
 | `-r`, `--raxml-global-parameters`     | Path to a file containing one single line with the arguments to pass to all the raxml runs. For instance, the file can contain: `--model GTR --brlen unscaled`  |
 | `-R`, `--raxml-global-parameters-string`   | Alternative to `--raxml-global-parameters`: a quoted string with the arguments to pass to all the raxml runs. For instance: `-R "--model GTR --brlen unscaled"`.   |
 | `--per-msa-raxml-parameters`    | Path to a file containing per-msa raxml parameters |
