@@ -1,0 +1,5 @@
+* [Home](https://github.com/BenoitMorel/ParGenes/wiki)
+  * [Compiling ParGenes](https://github.com/BenoitMorel/ParGenes#installation)
+  * [Running ParGenes](https://github.com/BenoitMorel/ParGenes/wiki/Running-ParGenes)
+  * [ParGenes outputs](https://github.com/BenoitMorel/ParGenes/wiki/ParGenes-outputs)
+  * [Troubleshooting](https://github.com/BenoitMorel/ParGenes/wiki/Troubleshooting)
