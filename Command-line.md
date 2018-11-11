@@ -50,6 +50,14 @@ Unless stated otherwise, we strongly recommend you to use absolute paths when gi
 | `-a`, `--`     | todo |
 | `-a`, `--`     | todo |
 
+### Astral arguments
+
+|    Command                |  Meaning  |
+|---------------------------|-----------|
+| `--use-astral`     | Run astral at the end, to generate a species tree from all the gene trees inferred with ParGenes |
+| `--astral-global-parameters`     | Path to a file containing arguments to pass to Astral |
+
+
 Other arguments (todo: move the to the upper array)
 
 ```
