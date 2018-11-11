@@ -1,4 +1,4 @@
-ParGenes output directory needs to be specified with the `-o` option. 
+Reminder: ParGenes output directory is the one specified with the `-o` option. 
 
 # Get the result trees
 
@@ -27,4 +27,7 @@ These directories contain the following files:
 * <step>_commands: description of the jobs to run
 * checkpoint_commands: jobs that finished (used by the checkpoint mechanism).
 * statistics.svg: a svg that shows which job was assigned to which CPU, and how long. 
+
+
+
 
