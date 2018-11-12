@@ -7,27 +7,6 @@ In addition, you need to specify a model: either with modeltesting (`-m`), to au
 example: `python pargenes/pargenes.py -a msa_dir -o output_dir -c 32 -d nt -R "--model GTR"`
 
 
-## Global raxml (or modeltest) options
-To specify some parameters to all raxml runs (for instance if you want to set the same model for all the MSAs), you can use `--raxml-global-parameters <file>`. The file should contain one unique line with all the raxml arguments you want to add. 
-
-Example of the content of this file:
-```--model GTR --brlen unscaled``` 
-
-The same applies to modeltest options (`--modeltest-global-parameters`)
-
-## Per-msa raxml (or modeltest) options
-
-To apply different options to each MSA, please use the option`--per-msa-raxml-parameters <file>`. 
-The file should contain one line per MSA for which you want to add options. Each line starts with the MSA file name (without its path!) followed with the arguments. 
-
-For instance:
-```
-msa1.fasta --model partition1.part 
-msa2.fasta --model partition2.part 
-msa3.fasta --model partition3.part 
-```
-
-The same applies to modeltest options (`--per-msa-modeltest-parameters`) 
 
 
 ## ParGenes arguments
@@ -82,8 +61,27 @@ Unless stated otherwise, we strongly recommend you to use absolute paths when gi
 | `--msa-filter`     | Path to a file with a list of filenames to process. The file should not contain paths, but filenames. ParGenes will only process MSAs that are both present in the list and in the initial input directory. |
 | `--core-assignment {high,medium,low}`     | Policy to decide the per-job number of cores (low favors a low per-job number of cores)|
 | `--percentage-jobs-double-cores`     | Percentage (between 0 and 1) of jobs that will receive twice more cores|
-| ``     | |
-| ``     | |
-| ``     | |
 
 
+
+## Global raxml (or modeltest) options
+To specify some parameters to all raxml runs (for instance if you want to set the same model for all the MSAs), you can use `--raxml-global-parameters <file>`. The file should contain one unique line with all the raxml arguments you want to add. 
+
+Example of the content of this file:
+```--model GTR --brlen unscaled``` 
+
+The same applies to modeltest options (`--modeltest-global-parameters`)
+
+## Per-msa raxml (or modeltest) options
+
+To apply different options to each MSA, please use the option`--per-msa-raxml-parameters <file>`. 
+The file should contain one line per MSA for which you want to add options. Each line starts with the MSA file name (without its path!) followed with the arguments. 
+
+For instance:
+```
+msa1.fasta --model partition1.part 
+msa2.fasta --model partition2.part 
+msa3.fasta --model partition3.part 
+```
+
+The same applies to modeltest options (`--per-msa-modeltest-parameters`) 
