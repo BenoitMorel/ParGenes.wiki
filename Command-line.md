@@ -18,11 +18,11 @@ Unless stated otherwise, we strongly recommend you to use absolute paths when gi
 |    Command                |  Meaning  |
 |---------------------------|-----------|
 | `-a`, `--alignments-dir`     | Directory containing the input MSA files (fasta or phylip). ParGenes will try to parse all the files in this directory. |
-| `-o`, `--output-dir`     | Output directory. If the directory does not exist, it ParGenes creates it. Else, ParGenes will abort unless you are running from a checkpoint (see `--continue` option) |
+| `-o`, `--output-dir`     | Output directory. If the directory does not exist, it ParGenes creates it. Else, ParGenes will abort unless you are running from a checkpoint (see also this [page](https://github.com/BenoitMorel/ParGenes/wiki/Checkpointing)) |
 | `-c`, `--cores`     | Number of cores allocated for this job. Do not exceed the number of physical cores available. Should be at least 2. |
 | `-d`, `--data-type`     | Alignments type: nucleotides or amino acids. Possible values: {`nt`,`aa`}. |
 | `--dry-run`     | Special mode to parse the MSA, and compute some statistics without running the analysis. In particular, outputs an estimation of the maximum number of cores that a user could assign to this job without losing parallel efficiency. See also [this section](https://github.com/BenoitMorel/ParGenes/wiki/Running-ParGenes#choosing-the-number-of-cores-and-the-parallelization-scheme) |
-| `--continue`     | Restart the analysis from the last checkpoint. Apart from this argument and the number of cores (̀`--cores`), please avoid changing any of the program inputs. For instance, use this option when your previous run stopped because of a hardware breakdown or a reached wall-time limit.  |
+| `--continue`     | Restart the analysis from the last checkpoint (see this [page](https://github.com/BenoitMorel/ParGenes/wiki/Checkpointing))  |
 | `--scheduler`     | Defines the scheduling strategy. Possible values are: {`split`,`onecore`,`openmp`}. Please read [this section](https://github.com/BenoitMorel/ParGenes/wiki/Running-ParGenes#choosing-the-number-of-cores-and-the-parallelization-scheme) |
 
 ### Arguments to customize RAxML-NG runs
