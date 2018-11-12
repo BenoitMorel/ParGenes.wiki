@@ -6,3 +6,4 @@
   * [**Monitoring**](https://github.com/BenoitMorel/ParGenes/wiki/Monitoring)
   * [**Outputs**](https://github.com/BenoitMorel/ParGenes/wiki/ParGenes-outputs)
 * [**Troubleshooting**](https://github.com/BenoitMorel/ParGenes/wiki/Troubleshooting)
+* [**Citation**](https://github.com/BenoitMorel/ParGenes/wiki/Citation)
