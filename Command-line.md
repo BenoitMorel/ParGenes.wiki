@@ -58,6 +58,9 @@ Unless stated otherwise, we strongly recommend you to use absolute paths when gi
 | `-b`, `--bs-trees`    | Number of bootstrap trees to compute |
 
 ### Arguments to customize ModelTest-NG runs
+
+|    Command                |  Meaning  |
+|---------------------------|-----------|
 | `-m`, `--use-modeltest`    | Autodetect the model with ModelTest-NG before running raxml |
 | `--modeltest-global-parameters`    | A file containing the parameters to pass to ModelTest-NG |
 | `--per-msa-modeltest-parameters`   | A file containing per-msa modeltest parameters |
@@ -67,6 +70,7 @@ Unless stated otherwise, we strongly recommend you to use absolute paths when gi
 
 ### Arguments to customize Astral run
 
+
 |    Command                |  Meaning  |
 |---------------------------|-----------|
 | `--use-astral`     | Run astral at the end, to generate a species tree from all the gene trees inferred with ParGenes |
@@ -74,10 +78,17 @@ Unless stated otherwise, we strongly recommend you to use absolute paths when gi
 
 ### Advanced arguments
 
-Other arguments (todo: move the to the upper array)
+|    Command                |  Meaning  |
+|---------------------------|-----------|
+| `--msa-filter`     | Path to a file with a list of filenames to process. The file should not contain paths, but filenames. ParGenes will only process MSAs that are both present in the list and in the initial input directory. |
+| ``     | |
+| ``     | |
+
+
+
 
 ```
-usage: pargenes.py 
+ 
   
   --msa-filter MSA_FILTER
                         A file containing the names of the msa files to
