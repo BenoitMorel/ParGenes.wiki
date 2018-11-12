@@ -31,7 +31,7 @@ Unless stated otherwise, we strongly recommend you to use absolute paths when gi
 |---------------------------|-----------|
 | `-r`, `--raxml-global-parameters`     | Path to a file containing one single line with the arguments to pass to all the raxml runs. See also this [section](https://github.com/BenoitMorel/ParGenes/wiki/Command-line#subprograms-global-options)  |
 | `-R`, `--raxml-global-parameters-string`   | Alternative to `--raxml-global-parameters`: a quoted string with the arguments to pass to all the raxml runs. For instance: `-R "--model GTR --brlen unscaled"`.   |
-| `--per-msa-raxml-parameters`    | Path to a file containing per-msa raxml parameters |
+| `--per-msa-raxml-parameters`    | Path to a file containing per-msa raxml parameters. See also this [section](https://github.com/BenoitMorel/ParGenes/wiki/Command-line#per-msa-subprograms-options) |
 | `-s`, `--random-starting-trees`    | Number of random starting trees |
 | `-p`, `--parsimony-starting-trees`    | Number of parsimony starting trees |
 | `-b`, `--bs-trees`    | Number of bootstrap trees to compute |
@@ -42,7 +42,7 @@ Unless stated otherwise, we strongly recommend you to use absolute paths when gi
 |---------------------------|-----------|
 | `-m`, `--use-modeltest`    | Autodetect the model with ModelTest-NG before running raxml |
 | `--modeltest-global-parameters`    | A file containing the parameters to pass to ModelTest-NG. See also this [section](https://github.com/BenoitMorel/ParGenes/wiki/Command-line#subprograms-global-options) |
-| `--per-msa-modeltest-parameters`   | A file containing per-msa modeltest parameters |
+| `--per-msa-modeltest-parameters`   | A file containing per-msa modeltest parameters. See also this [section](https://github.com/BenoitMorel/ParGenes/wiki/Command-line#per-msa-subprograms-options) |
 | `--modeltest-criteria {AICc,AIC,BIC}`   | The criterion to use for best-fit model selection |
 | `--modeltest-perjob-cores`   | Number of cores to assign to each modeltest core (at least 4) |
 
