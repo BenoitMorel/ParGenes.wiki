@@ -29,7 +29,7 @@ Unless stated otherwise, we strongly recommend you to use absolute paths when gi
 
 |    Command                |  Meaning  |
 |---------------------------|-----------|
-| `-r`, `--raxml-global-parameters`     | Path to a file containing one single line with the arguments to pass to all the raxml runs. For instance, the file can contain: `--model GTR --brlen unscaled`  |
+| `-r`, `--raxml-global-parameters`     | Path to a file containing one single line with the arguments to pass to all the raxml runs. See also this [section](https://github.com/BenoitMorel/ParGenes/wiki/Command-line#global-raxml-or-modeltest-options)`  |
 | `-R`, `--raxml-global-parameters-string`   | Alternative to `--raxml-global-parameters`: a quoted string with the arguments to pass to all the raxml runs. For instance: `-R "--model GTR --brlen unscaled"`.   |
 | `--per-msa-raxml-parameters`    | Path to a file containing per-msa raxml parameters |
 | `-s`, `--random-starting-trees`    | Number of random starting trees |
@@ -41,7 +41,7 @@ Unless stated otherwise, we strongly recommend you to use absolute paths when gi
 |    Command                |  Meaning  |
 |---------------------------|-----------|
 | `-m`, `--use-modeltest`    | Autodetect the model with ModelTest-NG before running raxml |
-| `--modeltest-global-parameters`    | A file containing the parameters to pass to ModelTest-NG |
+| `--modeltest-global-parameters`    | A file containing the parameters to pass to ModelTest-NG. See also this [section](https://github.com/BenoitMorel/ParGenes/wiki/Command-line#global-raxml-or-modeltest-options) |
 | `--per-msa-modeltest-parameters`   | A file containing per-msa modeltest parameters |
 | `--modeltest-criteria {AICc,AIC,BIC}`   | The criterion to use for best-fit model selection |
 | `--modeltest-perjob-cores`   | Number of cores to assign to each modeltest core (at least 4) |
@@ -52,7 +52,7 @@ Unless stated otherwise, we strongly recommend you to use absolute paths when gi
 |    Command                |  Meaning  |
 |---------------------------|-----------|
 | `--use-astral`     | Run astral at the end, to generate a species tree from all the gene trees inferred with ParGenes |
-| `--astral-global-parameters`     | Path to a file containing arguments to pass to Astral |
+| `--astral-global-parameters`     | Path to a file containing arguments to pass to Astral. See also this [section](https://github.com/BenoitMorel/ParGenes/wiki/Command-line#global-raxml-or-modeltest-options) |
 
 ### Advanced arguments
 
