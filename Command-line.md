@@ -65,8 +65,7 @@ Unless stated otherwise, we strongly recommend you to use absolute paths when gi
 | `--modeltest-global-parameters`    | A file containing the parameters to pass to ModelTest-NG |
 | `--per-msa-modeltest-parameters`   | A file containing per-msa modeltest parameters |
 | `--modeltest-criteria {AICc,AIC,BIC}`   | The criterion to use for best-fit model selection |
-| `--modeltest-perjob-cores`   | Number of cores to assign to each modeltest core (at
-                        least 4) |
+| `--modeltest-perjob-cores`   | Number of cores to assign to each modeltest core (at least 4) |
 
 ### Arguments to customize Astral run
 
@@ -81,36 +80,10 @@ Unless stated otherwise, we strongly recommend you to use absolute paths when gi
 |    Command                |  Meaning  |
 |---------------------------|-----------|
 | `--msa-filter`     | Path to a file with a list of filenames to process. The file should not contain paths, but filenames. ParGenes will only process MSAs that are both present in the list and in the initial input directory. |
+| `--core-assignment {high,medium,low}`     | Policy to decide the per-job number of cores (low favors a low per-job number of cores)|
+| `--percentage-jobs-double-cores`     | Percentage (between 0 and 1) of jobs that will receive twice more cores|
 | ``     | |
 | ``     | |
+| ``     | |
 
-
-
-
-```
- 
-  
-  --msa-filter MSA_FILTER
-                        A file containing the names of the msa files to
-                        process
-  --core-assignment {high,medium,low}
-                        Policy to decide the per-job number of cores (low
-                        favors a low per-job number of cores)
-
-
-  --percentage-jobs-double-cores PERCENTAGE_JOBS_DOUBLE_CORES
-                        Percentage (between 0 and 1) of jobs that will receive
-                        twice more cores
-  -m, --use-modeltest   Autodetect the model with modeltest
-  --modeltest-global-parameters MODELTEST_GLOBAL_PARAMETERS
-                        A file containing the parameters to pass to modeltest
-  --per-msa-modeltest-parameters PER_MSA_MODELTEST_PARAMETERS
-                        A file containing per-msa modeltest parameters
-  --modeltest-criteria {AICc,AIC,BIC}
-                        Alignments datatype
-  --modeltest-perjob-cores MODELTEST_CORES
-                        Number of cores to assign to each modeltest core (at
-                        least 4)
-
-```
 
