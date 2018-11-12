@@ -64,15 +64,22 @@ Unless stated otherwise, we strongly recommend you to use absolute paths when gi
 
 
 
-## Global raxml (or modeltest) options
+## Subprograms global options
+
+This paragraph applies to raxml, modeltest and astral. We take the example of raxml.
+
 To specify some parameters to all raxml runs (for instance if you want to set the same model for all the MSAs), you can use `--raxml-global-parameters <file>`. The file should contain one unique line with all the raxml arguments you want to add. 
 
 Example of the content of this file:
 ```--model GTR --brlen unscaled``` 
 
-The same applies to modeltest options (`--modeltest-global-parameters`)
+All raxml runs started with ParGenes will be called with these arguments.
 
-## Per-msa raxml (or modeltest) options
+The same applies to modeltest options (`--modeltest-global-parameters`), and astral options (`--astral-global-parameters`)
+
+## Per-msa subprograms options
+
+This applies to raxml and modeltest. We take the example of raxml.
 
 To apply different options to each MSA, please use the option`--per-msa-raxml-parameters <file>`. 
 The file should contain one line per MSA for which you want to add options. Each line starts with the MSA file name (without its path!) followed with the arguments. 
