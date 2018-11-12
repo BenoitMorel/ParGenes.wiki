@@ -46,7 +46,7 @@ Unless stated otherwise, we strongly recommend you to use absolute paths when gi
 | `--continue`     | Restart the analysis from the last checkpoint. Apart from this argument and the number of cores (̀`--cores`), please avoid changing any of the program inputs. For instance, use this option when your previous run stopped because of a hardware breakdown or a reached wall-time limit.  |
 | `--scheduler`     | Defines the scheduling strategy. Possible values are: {`split`,`onecore`,`openmp`}. Please read [this section](https://github.com/BenoitMorel/ParGenes/wiki/Running-ParGenes#choosing-the-number-of-cores-and-the-parallelization-scheme) |
 
-### Raxml-related arguments
+### Arguments to customize RAxML-NG runs
 
 |    Command                |  Meaning  |
 |---------------------------|-----------|
@@ -57,18 +57,22 @@ Unless stated otherwise, we strongly recommend you to use absolute paths when gi
 | `-p`, `--parsimony-starting-trees`    | Number of parsimony starting trees |
 | `-b`, `--bs-trees`    | Number of bootstrap trees to compute |
 
-### ModelTest arguments
+### Arguments to customize ModelTest-NG runs
+| `-m`, `--use-modeltest`    | Autodetect the model with ModelTest-NG before running raxml |
+| `--modeltest-global-parameters`    | A file containing the parameters to pass to ModelTest-NG |
+| `--per-msa-modeltest-parameters`   | A file containing per-msa modeltest parameters |
+| `--modeltest-criteria {AICc,AIC,BIC}`   | The criterion to use for best-fit model selection |
+| `--modeltest-perjob-cores`   | Number of cores to assign to each modeltest core (at
+                        least 4) |
 
-todo
-
-
-### Astral arguments
+### Arguments to customize Astral run
 
 |    Command                |  Meaning  |
 |---------------------------|-----------|
 | `--use-astral`     | Run astral at the end, to generate a species tree from all the gene trees inferred with ParGenes |
 | `--astral-global-parameters`     | Path to a file containing arguments to pass to Astral |
 
+### Advanced arguments
 
 Other arguments (todo: move the to the upper array)
 
