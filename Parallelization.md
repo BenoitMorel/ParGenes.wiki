@@ -1,6 +1,8 @@
 
 ## Choosing the parallelization scheme
 
+**We recently found some instabilities in the OpenMP implementation. Please prefer using the MPI (default) implementation**
+
 ParGenes provides an MPI (`--scheduler split`) and an OpenMP (`--scheduler openmp`) implementations.
  * Use MPI when running on a multiple nodes architecture (e.g. clusters).
  * Use OpenMP when running on your personal laptop or on a single node.
