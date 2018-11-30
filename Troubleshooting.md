@@ -16,5 +16,13 @@ If you encounter any issue when running ParGenes, please proceed the following i
 # Reporting
 If this page did not help solving your issue, please report it, either on the [raxml google group](https://groups.google.com/forum/#!forum/raxml), or open an issue on the present github repository. 
 
+When reporting an issue, please join a report file (`report.txt` in the ParGenes output directory).
+
+If the file was not generated, you can generate it with:
+```python pargenes/report.py <pargenes_directory> <pargenes_directory>/report.txt```
+where ```<pargenes_directory>``` is ParGenes output directory (corresponds to the `-o` argument when you called ParGenes).
+
+
+
 
 
