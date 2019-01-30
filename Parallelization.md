@@ -8,7 +8,7 @@ Depending on your hardware (personal computer, cluster etc.), you should use:
 
 ## Choosing the number of cores
 
-Warning: the number of cores should always be at least 2.
+Warning: the number of cores should always be at least 2 with `pargenes-mpi.py`.
 
 ### Find the recommended number of cores with ParGenes
 
