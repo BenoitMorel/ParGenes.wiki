@@ -1,12 +1,10 @@
 
 ## Choosing the parallelization scheme
 
-**We recently found some instabilities in the OpenMP implementation. Please prefer using the MPI (default) implementation**
+Depending on your hardware (personal computer, cluster etc.), you should use:
+ * `pargenes.py`: on single-node architecture (your personal computer, or remote machines with only one node)
+ * `pargenes-hpc.py`: on multiple-node architecture (for instance clusters). You need to have MPI installed.
 
-ParGenes provides an MPI (`--scheduler split`) and an OpenMP (`--scheduler openmp`) implementations.
- * Use MPI when running on a multiple nodes architecture (e.g. clusters).
- * Use OpenMP when running on your personal laptop or on a single node.
-If you are not sure about which one to use, stay with MPI (the default one).
 
 ## Choosing the number of cores
 
