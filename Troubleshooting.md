@@ -4,6 +4,7 @@
 # Compilation issues
 If you encounter any compilation issue, please proceed the following instructions:
 - check that you cloned the project with `--recursive`.
+- if you recently pulled the project with `git pull`, use `./gitpull.sh` instead (see the readme)
 
 # Running issues
 If you encounter any issue when running ParGenes, please proceed the following instructions:
