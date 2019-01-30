@@ -3,7 +3,7 @@
 
 Depending on your hardware (personal computer, cluster etc.), you should use:
  * `pargenes.py`: on single-node architecture (your personal computer, or remote machines with only one node)
- * `pargenes-hpc.py`: on multiple-node architecture (for instance clusters). You need to have MPI installed.
+ * `pargenes-mpi.py`: on multiple-node architecture (for instance clusters). You need to have MPI installed.
 
 
 ## Choosing the number of cores
