@@ -25,7 +25,7 @@ Unless stated otherwise, we strongly recommend you to use absolute paths when gi
 | `-d`, `--data-type`     | Alignments type: nucleotides or amino acids. Possible values: {`nt`,`aa`}. |
 | `--dry-run`     | Special mode to parse the MSA, and compute some statistics without running the analysis. In particular, outputs an estimation of the maximum number of cores that a user could assign to this job without losing parallel efficiency. See also [this section](https://github.com/BenoitMorel/ParGenes/wiki/Running-ParGenes#choosing-the-number-of-cores-and-the-parallelization-scheme) |
 | `--continue`     | Restart the analysis from the last checkpoint (see this [page](https://github.com/BenoitMorel/ParGenes/wiki/Checkpointing))  |
-| `--scheduler`     | Defines the scheduling strategy. Possible values are: {`split`,`onecore`,`openmp`}. Please read [this section](https://github.com/BenoitMorel/ParGenes/wiki/Running-ParGenes#choosing-the-number-of-cores-and-the-parallelization-scheme) |
+
 
 ### Arguments to customize RAxML-NG runs
 
