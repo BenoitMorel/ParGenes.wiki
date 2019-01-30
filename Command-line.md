@@ -1,3 +1,5 @@
+Please note that we provide two ParGenes scripts, depending on your hardware (e.g. personal computer or cluster). Read [this section](https://github.com/BenoitMorel/ParGenes/wiki/Parallelization#choosing-the-parallelization-scheme).
+
 ## Minimum command line
 
 Specify at least the directory containing the MSAs (`-a`), the output directory (`-o`), the number of cores (`-c`) and the type of the sequences (`-d` `aa` or `nt`).
