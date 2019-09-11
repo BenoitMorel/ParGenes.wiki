@@ -37,6 +37,8 @@ Unless stated otherwise, we strongly recommend you to use absolute paths when gi
 | `-s`, `--random-starting-trees`    | Number of random starting trees |
 | `-p`, `--parsimony-starting-trees`    | Number of parsimony starting trees |
 | `-b`, `--bs-trees`    | Number of bootstrap trees to compute |
+| `--autoMRE`    | autoMRE bootstrap convergence test. You need to specify the maximum number of boostraps with `--bs-tree` |
+
 
 ### Arguments to customize ModelTest-NG runs
 
