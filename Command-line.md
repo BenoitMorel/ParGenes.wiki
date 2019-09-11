@@ -38,7 +38,7 @@ Unless stated otherwise, we strongly recommend you to use absolute paths when gi
 | `-p`, `--parsimony-starting-trees`    | Number of parsimony starting trees |
 | `-b`, `--bs-trees`    | Number of bootstrap trees to compute |
 | `--autoMRE`    | autoMRE bootstrap convergence test. You need to specify the maximum number of boostraps with `--bs-tree` |
-
+| ``--raxml-binary`    | Override raxml-ng binary location |
 
 ### Arguments to customize ModelTest-NG runs
 
@@ -49,6 +49,7 @@ Unless stated otherwise, we strongly recommend you to use absolute paths when gi
 | `--per-msa-modeltest-parameters`   | A file containing per-msa modeltest parameters. See also this [section](https://github.com/BenoitMorel/ParGenes/wiki/Command-line#per-msa-subprograms-options) |
 | `--modeltest-criteria {AICc,AIC,BIC}`   | The criterion to use for best-fit model selection |
 | `--modeltest-perjob-cores`   | Number of cores to assign to each modeltest core (at least 4) |
+| ``--modeltest-binary`    | Override modeltest-ng binary location |
 
 ### Arguments to customize Astral run
 
