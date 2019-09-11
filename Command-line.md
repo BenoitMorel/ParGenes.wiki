@@ -9,8 +9,6 @@ In addition, you need to specify a model: either with modeltesting (`-m`), to au
 example: `python pargenes/pargenes.py -a msa_dir -o output_dir -c 32 -d nt -R "--model GTR"`
 
 
-
-
 ## ParGenes arguments
 
 Unless stated otherwise, we strongly recommend you to use absolute paths when giving a file or directory location.
@@ -97,3 +95,20 @@ msa3.fasta --model partition3.part
 ```
 
 The same applies to modeltest options (`--per-msa-modeltest-parameters`) 
+
+
+## Overriding raxml-ng and modeltest-ng binary locations
+
+If you want to use a custom version of raxml-ng or modeltest-ng (for instance if you already have them installed on your machine, or if you want to use a specific version), you can use `--raxml-binary` and `--modeltest-binary` options. In this case, you don't need to install all the dependencies `./install.sh` but you have to run `./install_scheduler_only`.
+
+Please pay attention that if you use the MPI version of ParGenes `pargenes-mpi.py`, the binaries should be  installed as libraries. In this case, when compiling your custom raxml-ng or modeltest-ng repository, please add the cmake flag `-DBUILD_AS_LIBRARY=ON`:
+`cmake -DUSE_TERRAPHAST=OFF -DUSE_MPI=ON -DBUILD_AS_LIBRARY=ON ..`
+If you use the non-MPI version of ParGenes, the binary is the normal executable.
+
+examples:
+```
+python pargenes/pargenes.py -a msa_dir -o output_dir -c 32 -d nt -R "--model GTR" --raxml-binary /home/benoit/raxml-ng/bin/raxml-ng
+```
+```
+python pargenes/pargenes-mpi.py -a msa_dir -o output_dir -c 512 -d nt -R "--model GTR" --raxml-binary /home/benoit/raxml-ng/bin/raxml-ng-mpi.so
+```
