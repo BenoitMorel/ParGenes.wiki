@@ -6,5 +6,6 @@
   * [**Checkpointing**](https://github.com/BenoitMorel/ParGenes/wiki/Checkpointing)
   * [**Monitoring**](https://github.com/BenoitMorel/ParGenes/wiki/Monitoring)
   * [**Outputs**](https://github.com/BenoitMorel/ParGenes/wiki/ParGenes-outputs)
+  * [**Running on MacOS**](https://github.com/BenoitMorel/ParGenes/wiki/Running-on-MacOS)
 * [**Troubleshooting**](https://github.com/BenoitMorel/ParGenes/wiki/Troubleshooting)
 * [**Citation**](https://github.com/BenoitMorel/ParGenes/wiki/Citation)
