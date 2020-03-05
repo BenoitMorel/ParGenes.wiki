@@ -1,5 +1,7 @@
 Reminder: ParGenes output directory is the one specified with the `-o` option. 
 
+New! ParGenes now provides an export script to export the most relevant output files into a single directory. See more [Here](https://github.com/BenoitMorel/ParGenes/wiki/Exporting-relevant-files).
+
 # Get the result trees
 
 Without BS support values: `mlsearch_run/results/<MSA_NAME>/<MSA_NAME>.raxml.bestTree`
