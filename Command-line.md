@@ -112,3 +112,10 @@ python pargenes/pargenes.py -a msa_dir -o output_dir -c 32 -d nt -R "--model GTR
 ```
 python pargenes/pargenes-hpc.py -a msa_dir -o output_dir -c 512 -d nt -R "--model GTR" --raxml-binary /home/benoit/raxml-ng/bin/raxml-ng-mpi.so
 ```
+
+If you built your own raxml-ng library, you can test it with:
+```
+cd tests # from the ParGenes repository root directory
+./test_custom_raxml_library.sh path_to_your_library
+```
+
