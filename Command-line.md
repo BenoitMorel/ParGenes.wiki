@@ -56,6 +56,7 @@ Unless stated otherwise, we strongly recommend you to use absolute paths when gi
 |---------------------------|-----------|
 | `--use-astral`     | Run astral at the end, to generate a species tree from all the gene trees inferred with ParGenes |
 | `--astral-global-parameters`     | Path to a file containing arguments to pass to Astral. See also this [section](https://github.com/BenoitMorel/ParGenes/wiki/Command-line#subprograms-global-options) |
+| ``--astral-jar`    | Override ASTRAL jar location |
 
 ### Advanced arguments
 
