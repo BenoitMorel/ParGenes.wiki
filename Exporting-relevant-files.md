@@ -1,6 +1,6 @@
 ParGenes outputs a lot of files, some of them irrelevant for most users (logs, binary MSAs etc.) after ParGenes successfully ran.
 
-We provide an export script [export.py](https://github.com/BenoitMorel/ParGenes/blob/master/pargenes/export.py) to export some of the most relevant files into one single directory. 
+We provide an export script [export.py](https://github.com/BenoitMorel/ParGenes/blob/master/pargenes/pargenes_src/export.py) to export some of the most relevant files into one single directory. 
 
 Before doing an export, please make sure that your ParGenes run successfully finished. Then run the export as follow:
 
