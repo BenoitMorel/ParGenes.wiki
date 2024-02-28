@@ -36,7 +36,7 @@ Unless stated otherwise, we strongly recommend you to use absolute paths when gi
 | `-p`, `--parsimony-starting-trees`    | Number of parsimony starting trees |
 | `-b`, `--bs-trees`    | Number of bootstrap trees to compute |
 | `--autoMRE`    | autoMRE bootstrap convergence test. You need to specify the maximum number of boostraps with `--bs-tree`. Note that in this mode, ParGenes do NOT parallelize over the bootstraps, which might greatly affect parallel efficiency.|
-| ``--raxml-binary`    | Override raxml-ng binary location |
+| `--raxml-binary`    | Override raxml-ng binary location |
 
 ### Arguments to customize ModelTest-NG runs
 
@@ -47,16 +47,19 @@ Unless stated otherwise, we strongly recommend you to use absolute paths when gi
 | `--per-msa-modeltest-parameters`   | A file containing per-msa modeltest parameters. See also this [section](https://github.com/BenoitMorel/ParGenes/wiki/Command-line#per-msa-subprograms-options) |
 | `--modeltest-criteria {AICc,AIC,BIC}`   | The criterion to use for best-fit model selection |
 | `--modeltest-perjob-cores`   | Number of cores to assign to each modeltest core (at least 4) |
-| ``--modeltest-binary`    | Override modeltest-ng binary location |
+| `--modeltest-binary`    | Override modeltest-ng binary location |
 
-### Arguments to customize Astral run
+### Arguments to customize ASTRAL/ASTER run
 
+| Command | Meaning |
+| --- | --- |
+| `--use-astral` | Run [ASTRAL III](https://github.com/smirarab/ASTRAL) at the end, to generate a species tree from all the gene trees inferred with ParGenes. |
+| `--astral-global-parameters` | Path to a file containing arguments to pass to Astral. See also this [section](https://github.com/BenoitMorel/ParGenes/wiki/Command-line#subprograms-global-options). |
+| `--astral-jar` | Override ASTRAL jar location. |
+| `--use-aster` | Run [ASTER](https://github.com/chaoszhang/ASTER) (instead of ASTRAL) at the end, to generate a species tree from all the gene trees inferred with ParGenes. |
+| `--aster-bin <name or path>` | Name or path to programs `astral`, `astral-hybrid`, or `astral-pro`. |
+| `--aster-global-parameters <text file>` | Pass extra parameters to any of the chosen ASTER programs in a text file. |
 
-|    Command                |  Meaning  |
-|---------------------------|-----------|
-| `--use-astral`     | Run astral at the end, to generate a species tree from all the gene trees inferred with ParGenes |
-| `--astral-global-parameters`     | Path to a file containing arguments to pass to Astral. See also this [section](https://github.com/BenoitMorel/ParGenes/wiki/Command-line#subprograms-global-options) |
-| ``--astral-jar`    | Override ASTRAL jar location |
 
 ### Advanced arguments
 
@@ -79,7 +82,7 @@ Example of the content of this file:
 
 All raxml runs started with ParGenes will be called with these arguments.
 
-The same applies to modeltest options (`--modeltest-global-parameters`), and astral options (`--astral-global-parameters`)
+The same applies to modeltest options (`--modeltest-global-parameters`), astral options (`--astral-global-parameters`), and aster options (`--aster-global-parameters`).
 
 ## Per-msa subprograms options
 
